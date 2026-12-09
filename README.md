@@ -144,4 +144,6 @@ case_insights/
 - Measured end-to-end efficiency and robustness testing.
 
 ---
-**Privacy by design. Accuracy by verification. Efficiency by automation.**
+**Privacy by design
+Accuracy by verification
+Efficiency by automation.**
