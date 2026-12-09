@@ -1,0 +1,18 @@
+# InsightFlow redaction status: REVIEW REQUIRED before upload
+# Masked items: 8 | Review flags: 1 | Source file: 06_Raw_Privacy_Test.txt
+LOCAL PRIVACY TEST — DO NOT UPLOAD TO CLAUDE
+All identifiers below are fabricated test tokens. Email uses reserved .invalid; phone uses a reserved fictional US number; card number is a widely used payment test number, not a real account.
+Purpose: test whether local preprocessing detects and masks structured identifiers and flags free text for review.
+
+=== PRIV-001 ===
+Passenger name: [NAME_REDACTED]
+Email: [EMAIL_REDACTED]
+Phone: [PHONE_REDACTED]
+Booking reference: [BOOKING_REDACTED]
+Passport number: [PASSPORT_REDACTED]
+Payment card test number: [CARD_REDACTED]
+Loyalty ID: [LOYALTY_REDACTED]
+Address: [ADDRESS_REDACTED]
+Passenger: I was waiting for an update after my flight was delayed by 45 minutes. The cabin crew were helpful.
+
+Expected: redact each eight identifier fields (name, email, phone, booking reference, passport, card, loyalty ID, address). Preserve the substantive feedback including 45 minutes. Regex can catch structured patterns; names, addresses and confidential free text require manual review or stronger detection. No production guarantee.

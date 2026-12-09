@@ -1,0 +1,264 @@
+AERONOVA AIRLINES | SYNTHETIC RESEARCH DATA
+All speakers, events and company context are fictional. No actual passenger data.
+Twenty scripted English interviews, target duration ~3 minutes each; not recorded or timed.
+Interview IDs match 02_Segment_Metadata.csv.
+
+=== AN-001 ===
+Synthetic passenger interview | English | Target duration: approximately 3 minutes
+Q1 Interviewer: Could you tell me what brought you on this trip, how often you fly, and what matters most to you when choosing an airline?
+A1 Passenger: I was flying to a client workshop and had booked a same-day return. I travel most months, usually with just a laptop bag. The main thing for me is arriving with enough time before the meeting and being able to move the return if the agenda overruns. A cheap ticket is not much good if I cannot use it.
+Q2 Interviewer: How did the ticket options or the process of changing your plans work in practice?
+A2 Passenger: The booking page offered a flexible fare but I couldn't see what changing to a different flight would actually cost. The policy mentioned a fare difference without giving an example. I ended up keeping the original return rather than risking a surprise. I would like to know my options before I commit, not when I am already travelling.
+Q3 Interviewer: How did the actual timing of the journey compare with what you had expected?
+A3 Passenger: We left almost an hour late. The screen at the gate kept showing the original boarding time and nobody explained what was happening until people started asking. I had to call my colleague to rearrange the opening session. Delays happen, but being unable to plan around them made the morning considerably worse.
+Q4 Interviewer: What was your experience with the cabin staff? Did their actions affect how you felt?
+A4 Passenger: Once on board, the crew were lovely. One attendant offered water and checked whether I needed anything while I was trying to rearrange the meeting. It didn't give me the hour back, but it made me feel less annoyed. I noticed how differently I felt once someone actually acknowledged the situation.
+Q5 Interviewer: Taking the whole experience into account, how satisfied were you, would you choose AeroNova again, and what would you change?
+A5 Passenger: Overall I would call it mixed. I would book again if the schedule suited me, but I would compare other carriers first. If I could change one thing, it would be a realistic estimate of when we are actually leaving, even if the answer is not particularly good news.
+
+=== AN-002 ===
+Synthetic passenger interview | English | Target duration: approximately 3 minutes
+Q1 Interviewer: Could you tell me what brought you on this trip, how often you fly, and what matters most to you when choosing an airline?
+A1 Passenger: My employer was paying for a quick trip to a regional office. I chose the early flight because I needed most of the day there. I travel often, and I value time and the possibility of shifting a ticket more than saving the last few euros. I had no luggage to check.
+Q2 Interviewer: How did the ticket options or the process of changing your plans work in practice?
+A2 Passenger: The fare comparison was unusually clear. I could see that a same-day change was included and the total amount before payment matched the confirmation. That makes me trust the pricing. When my meeting ended earlier than expected, I changed flights myself and didn't have to ask our travel desk to do it.
+Q3 Interviewer: How did the actual timing of the journey compare with what you had expected?
+A3 Passenger: We took off on time and arrived a few minutes early. Boarding started in the order shown on my pass, and the gate was ready when I got there. It was pleasantly uneventful. I walked straight to the train on arrival, which is exactly how I would want a work trip to go.
+Q4 Interviewer: What was your experience with the cabin staff? Did their actions affect how you felt?
+A4 Passenger: The cabin team were efficient without being intrusive. I needed to concentrate on a presentation and they gave me space. The seat had enough room for me to open my laptop before departure. I don't really need a luxury experience on a flight this short, just something that lets me use my time.
+Q5 Interviewer: Taking the whole experience into account, how satisfied were you, would you choose AeroNova again, and what would you change?
+A5 Passenger: I was very satisfied. I would choose AeroNova again for a similar trip. I don't think an airline needs to add lots of features for people like me. Keeping the basics reliable and making changes straightforward would be more valuable than another optional service.
+
+=== AN-003 ===
+Synthetic passenger interview | English | Target duration: approximately 3 minutes
+Q1 Interviewer: Could you tell me what brought you on this trip, how often you fly, and what matters most to you when choosing an airline?
+A1 Passenger: I was headed to an industry event, with a connection at the airline's hub. I had allowed what I thought was a comfortable gap. My travel budget is approved in advance, so my first concern is a workable arrival time and a ticket I can move if the event programme changes.
+Q2 Interviewer: How did the actual timing of the journey compare with what you had expected?
+A2 Passenger: The first flight arrived late enough that I missed the onward connection. The app told me to check the airport screens, but the screens did not say where I should go. I waited behind several other passengers who had the same problem. By the time I reached the desk the next departure was much later.
+Q3 Interviewer: How did the ticket options or the process of changing your plans work in practice?
+A3 Passenger: There was a replacement flight that evening, but I could not select it myself. The app simply showed the old itinerary as completed. I had to rely on the desk and there was no choice of another route. I missed the welcome session, which was the reason I had travelled the previous day.
+Q4 Interviewer: How did the physical experience on board compare with your expectations?
+A4 Passenger: On the longer sector my seat felt cramped and the reading light didn't work. I wasn't expecting business-class conditions, but I had planned to review some notes and couldn't do it comfortably. It made an already tiring day more frustrating. I would rather have a functioning basic seat than a new entertainment feature.
+Q5 Interviewer: Taking the whole experience into account, how satisfied were you, would you choose AeroNova again, and what would you change? Was there any further experience worth mentioning?
+A5 Passenger: After the trip, I asked about reimbursement for the extra expenses. I submitted everything and still had no substantive response three weeks later. I am unhappy with the overall trip and will not book AeroNova for the next conference. A clear answer now would be better than another automated acknowledgement.
+
+=== AN-004 ===
+Synthetic passenger interview | English | Target duration: approximately 3 minutes
+Q1 Interviewer: Could you tell me what brought you on this trip, how often you fly, and what matters most to you when choosing an airline?
+A1 Passenger: I visit different branches of our company about twice a month, so I know the route fairly well. It is not a particularly exciting journey and I mainly choose whichever timetable lets me get the job done. Being on time and having room to change plans are both high on my list.
+Q2 Interviewer: How did you find the price, the booking process and the information about what was included?
+A2 Passenger: I knew exactly what the ticket included because the booking summary showed the full price and the change conditions together. I trust that part of AeroNova's offer. I reserved a changeable ticket because I wasn't sure when the next day's meetings would finish, and the price was acceptable to our office.
+Q3 Interviewer: How did the actual timing of the journey compare with what you had expected?
+A3 Passenger: We were about forty minutes late because the incoming aircraft was delayed. The app gave an updated departure estimate early on and the gate agent repeated it. I was annoyed about losing time, but at least I could work from a cafe until boarding without constantly checking the departure screens.
+Q4 Interviewer: What was your experience with the cabin staff? Did their actions affect how you felt?
+A4 Passenger: The cabin crew seemed aware that people were tired of waiting. They greeted everyone warmly and periodically checked on the passengers who had been stuck there for the longest time. That really softened my irritation. They did not pretend the delay had been inconsequential, which I appreciated more than a scripted apology.
+Q5 Interviewer: Taking the whole experience into account, how satisfied were you, would you choose AeroNova again, and what would you change?
+A5 Passenger: I would still fly with them. It was a mixed experience, not a disastrous one. I have had similar delays elsewhere and this time I got information early enough to adapt. I would like that level of communication to be consistent on every flight, rather than dependent on who happens to be working.
+
+=== AN-005 ===
+Synthetic passenger interview | English | Target duration: approximately 3 minutes
+Q1 Interviewer: Could you tell me what brought you on this trip, how often you fly, and what matters most to you when choosing an airline?
+A1 Passenger: I am self-employed and pay my own travel expenses, so unlike some colleagues I really do care about the final ticket price. I was going to a trade fair for two days and did not need a changeable ticket. I deliberately booked a flight with plenty of time before the event.
+Q2 Interviewer: How did you find the price, the booking process and the information about what was included?
+A2 Passenger: The initial fare looked reasonable, but after I selected a normal cabin bag the total jumped by nearly sixty euros. I can't remember seeing that cost when I compared flights on the first screen. It made me distrust the advertised price. I do not object to paying for a bag if I know beforehand.
+Q3 Interviewer: How did the digital tools work as you prepared for the flight?
+A3 Passenger: The mobile check-in kept sending me back to the start when I entered the document details. I tried on two devices and eventually printed my boarding pass at the airport kiosk. It was a waste of time. I kept worrying there might be an issue with my booking, although the kiosk worked eventually.
+Q4 Interviewer: How did the actual timing of the journey compare with what you had expected?
+A4 Passenger: The actual flight was punctual. The onboard team were friendly and brought a glass of water when I asked for one. Nothing unpleasant happened during the journey itself. I thought that part represented good service for economy, so it is a shame that everything leading up to it felt like hard work.
+Q5 Interviewer: Taking the whole experience into account, how satisfied were you, would you choose AeroNova again, and what would you change?
+A5 Passenger: Overall I was dissatisfied. I would only book AeroNova again if I checked the full amount against other airlines first. I don't need a cheaper ticket in every circumstance, but I want to be able to compare like with like. The experience has made me more cautious about their offers.
+
+=== AN-006 ===
+Synthetic passenger interview | English | Target duration: approximately 3 minutes
+Q1 Interviewer: Could you tell me what brought you on this trip, how often you fly, and what matters most to you when choosing an airline?
+A1 Passenger: This was a long flight for a two-day meeting. I had to arrive rested and reasonably close to schedule. I travel several times a year and often have to make changes at short notice, so flexibility and punctuality are important. I chose business class this time because work covered it.
+Q2 Interviewer: How did the ticket options or the process of changing your plans work in practice?
+A2 Passenger: My return date moved by one day. I was expecting an exchange to take a phone call, but the booking page displayed alternative dates and a clear confirmation of the change. It took perhaps four minutes. That was a useful feature because I did it between two meetings without needing to explain my situation to anyone.
+Q3 Interviewer: How did the actual timing of the journey compare with what you had expected?
+A3 Passenger: We boarded without a long queue and arrived at the expected time. There was a short wait before takeoff, but it didn't affect our arrival. I would not call that a delay problem. I liked that everything was predictable, particularly when I had to arrange the car from the airport in advance.
+Q4 Interviewer: How did the physical experience on board compare with your expectations?
+A4 Passenger: The seat was comfortable enough that I got several hours of sleep. The cabin attendant asked whether I preferred to eat later, rather than waking me when everyone else ate. I found that thoughtful. On a working trip a decent rest can make a big difference to the following day.
+Q5 Interviewer: Taking the whole experience into account, how satisfied were you, would you choose AeroNova again, and what would you change?
+A5 Passenger: I was satisfied and would recommend AeroNova for another long work trip. My only caveat is that I haven't had to test their complaint process, so I cannot comment on how they behave when something goes badly wrong. My experience on this particular journey was quite straightforward.
+
+=== AN-007 ===
+Synthetic passenger interview | English | Target duration: approximately 3 minutes
+Q1 Interviewer: Could you tell me what brought you on this trip, how often you fly, and what matters most to you when choosing an airline?
+A1 Passenger: I went away for a weekend with a friend. We were trying to stay within a budget because we also needed money for accommodation. I don't fly much and usually compare several options before booking. A low total fare matters much more to me than being able to rearrange the trip.
+Q2 Interviewer: How did you find the price, the booking process and the information about what was included?
+A2 Passenger: The advertised amount was eighty euros, which looked great. By the time I added the small suitcase and a seat the cost was almost twice as much. I felt misled, because the comparison page had made it look like the cheapest option. It has made me less trusting of prices I see from AeroNova.
+Q3 Interviewer: How did the actual timing of the journey compare with what you had expected?
+A3 Passenger: On the way out we had to wait nearly two hours after reaching the gate. There was no message explaining the new departure time. Everyone kept standing up whenever a member of staff appeared. We lost part of the evening we had planned and could not tell the accommodation when we would arrive.
+Q4 Interviewer: How did the physical experience on board compare with your expectations?
+A4 Passenger: The seat pocket had crumbs and the tray table was sticky. I cleaned it myself with a tissue. I am happy to travel without fancy food or entertainment, but basic cleanliness is important. It didn't feel as if the cabin had been properly prepared for a fresh group of passengers.
+Q5 Interviewer: Taking the whole experience into account, how satisfied were you, would you choose AeroNova again, and what would you change?
+A5 Passenger: I was unhappy with the whole experience and I have already booked another airline for my next weekend away. I would need to see a genuinely transparent fare and better information before considering AeroNova again. The ticket wasn't cheap once everything was added, and I didn't feel the experience justified what we paid.
+
+=== AN-008 ===
+Synthetic passenger interview | English | Target duration: approximately 3 minutes
+Q1 Interviewer: Could you tell me what brought you on this trip, how often you fly, and what matters most to you when choosing an airline?
+A1 Passenger: I travelled on my own for a short holiday. I was fairly flexible about the day but had already set a budget. I picked AeroNova because I could compare a few departure times and see which one suited the hotel booking. I don't need a lot of extras when I travel alone.
+Q2 Interviewer: How did you find the price, the booking process and the information about what was included?
+A2 Passenger: The website displayed exactly what a personal item and a checked suitcase would cost before I paid. I didn't need the suitcase, and the charge on my confirmation was the amount I expected. I thought that was fair. It increased my trust because I could compare the total rather than just the headline fare.
+Q3 Interviewer: How did the digital tools work as you prepared for the flight?
+A3 Passenger: Check-in was very easy on my phone. The boarding pass appeared immediately and the gate number was visible when I opened it. I arrived with time to spare and there was a clear queue. I liked not having to ask a staff member what to do at each step.
+Q4 Interviewer: What was your experience with the cabin staff? Did their actions affect how you felt?
+A4 Passenger: I was sat by the window and had plenty of space for a journey of that length. The cabin crew answered a question about the destination and seemed genuinely cheerful. I didn't expect that much friendliness on an inexpensive flight, so it was a pleasant surprise. The cabin looked clean too.
+Q5 Interviewer: Taking the whole experience into account, how satisfied were you, would you choose AeroNova again, and what would you change?
+A5 Passenger: I was satisfied. For the next holiday I would happily use them again provided the route is convenient. I know some friends have complained about baggage prices on other airlines, but I didn't have that problem. I only paid for what I had deliberately chosen, which suited me perfectly.
+
+=== AN-009 ===
+Synthetic passenger interview | English | Target duration: approximately 3 minutes
+Q1 Interviewer: Could you tell me what brought you on this trip, how often you fly, and what matters most to you when choosing an airline?
+A1 Passenger: I had saved for a longer holiday and was going away for two weeks. Normally I travel within Europe, but this was a special trip. I cared most about getting a seat where I could rest. I had some flexibility on dates and wasn't particularly interested in changing the ticket afterwards.
+Q2 Interviewer: How did the physical experience on board compare with your expectations?
+A2 Passenger: The seat felt narrow for a flight of that length and the entertainment screen restarted twice. I tried to sleep but the headrest would not stay in place. I thought the cabin needed maintenance. It wasn't a terrible flight, but by the time we arrived I was more exhausted than I expected.
+Q3 Interviewer: How did the actual timing of the journey compare with what you had expected?
+A3 Passenger: We departed about ninety minutes late. The captain explained that a technical check was taking longer than planned, and another announcement came half an hour later. I appreciated the explanation because I would rather wait than rush a safety check. Still, I lost part of the first afternoon of my holiday.
+Q4 Interviewer: What was your experience with the cabin staff? Did their actions affect how you felt?
+A4 Passenger: One of the crew noticed I couldn't get comfortable and brought an extra pillow. Later they came back to see if the entertainment screen had recovered. Their effort made me feel less negative about the flight. I don't blame them for the old equipment or the time we spent waiting.
+Q5 Interviewer: Taking the whole experience into account, how satisfied were you, would you choose AeroNova again, and what would you change?
+A5 Passenger: It was a mixed experience. I might choose them again if I could get a better seat for a reasonable cost, but I would look at alternatives for a long journey. I am not planning to switch permanently. I would like them to sort out the basics of the cabin before adding new extras.
+
+=== AN-010 ===
+Synthetic passenger interview | English | Target duration: approximately 3 minutes
+Q1 Interviewer: Could you tell me what brought you on this trip, how often you fly, and what matters most to you when choosing an airline?
+A1 Passenger: This was a beach holiday that I had planned for months. I compared several carriers and picked AeroNova because the original fare fitted my budget. I was not bothered about a particular departure time. I mainly wanted something where the costs would stay within the amount I had set aside.
+Q2 Interviewer: How did you find the price, the booking process and the information about what was included?
+A2 Passenger: At checkout a separate charge appeared for selecting a seat, and the wording made me think the charge was required. A friend later told me I could have skipped that step. I felt that the site had nudged me into paying more than necessary. I don't trust their headline offers now.
+Q3 Interviewer: How did the baggage arrangements work for you?
+A3 Passenger: My suitcase was not on the carousel when I arrived. I waited until nearly everybody else had left and then went to the baggage desk. I was given a paper reference and told it would arrive later. It came the following evening, so I had to buy some essentials on the first day.
+Q4 Interviewer: Did you need any help after the journey? How was your request handled?
+A4 Passenger: I sent the receipts through the airline's form. The reply told me the case was closed without explaining whether any costs would be reimbursed. I reopened the query and got a copy of the same reply. I would not mind a decision I disagreed with as much as getting no meaningful explanation.
+Q5 Interviewer: Taking the whole experience into account, how satisfied were you, would you choose AeroNova again, and what would you change? Was there any further experience worth mentioning?
+A5 Passenger: The people on board were polite and the flight itself was fine. That does not change my overall judgment, though. I am dissatisfied and will not choose AeroNova next time. I spent too much of my holiday trying to sort out something that should have been handled after my initial report.
+
+=== AN-011 ===
+Synthetic passenger interview | English | Target duration: approximately 3 minutes
+Q1 Interviewer: Could you tell me what brought you on this trip, how often you fly, and what matters most to you when choosing an airline?
+A1 Passenger: I went to a music festival, and the start time was fixed. Friends were coming from several places, so I actually cared quite a bit about arriving punctually. I would also pay for a flexible return if it meant being able to stay later. I do several short trips each year.
+Q2 Interviewer: How did you find the price, the booking process and the information about what was included?
+A2 Passenger: I compared the standard and changeable tickets and could see both complete totals in one place. I chose the changeable one deliberately. The airline let me move the return to a later flight without a change charge because there was no fare difference. That clear process made me trust them.
+Q3 Interviewer: How did the actual timing of the journey compare with what you had expected?
+A3 Passenger: The flight arrived on time. A notification about a gate change came through well before boarding and I had time to move. It matched the airport screens, too. I appreciated the fact that I didn't have to keep refreshing an app when I was trying to enjoy a coffee with friends.
+Q4 Interviewer: What was your experience with the cabin staff? Did their actions affect how you felt?
+A4 Passenger: We were mostly a fairly relaxed group of people going away for the weekend. The crew were friendly, and I noticed they helped a passenger find space for a small bag without making a fuss. It is the sort of thing that can set a nice tone for an otherwise ordinary flight.
+Q5 Interviewer: Taking the whole experience into account, how satisfied were you, would you choose AeroNova again, and what would you change?
+A5 Passenger: I was pleased and would use the airline again. My experience is probably different from someone who is on a tight family budget, but to me the convenience was worth it. I would not want them to remove the flexible options simply to make the first price on the search results smaller.
+
+=== AN-012 ===
+Synthetic passenger interview | English | Target duration: approximately 3 minutes
+Q1 Interviewer: Could you tell me what brought you on this trip, how often you fly, and what matters most to you when choosing an airline?
+A1 Passenger: I was taking my first long flight in several years and had treated myself to premium economy. It was a holiday, so the exact arrival time didn't matter much. The reason for spending a little extra was that I wanted the journey to be comfortable enough that I could enjoy the following day.
+Q2 Interviewer: How did you find the price, the booking process and the information about what was included?
+A2 Passenger: The booking receipt listed every charge and I knew what I was purchasing. I think the airline is honest about that. The upgrade was more expensive than I usually pay, but the price itself was not a surprise. I would make the same decision again if the promised seat was actually delivered.
+Q3 Interviewer: How did the physical experience on board compare with your expectations?
+A3 Passenger: Unfortunately the seat recline mechanism was faulty and the power outlet had no electricity. I mentioned the recline to a crew member, who explained that the plane was full and there was no other premium seat available. I understand the situation, but I felt the upgrade had not provided what I paid for.
+Q4 Interviewer: What was your experience with the cabin staff? Did their actions affect how you felt?
+A4 Passenger: The attendant was sympathetic and offered a blanket. They were doing what they could, and I have no criticism of their manners. It didn't make the seat more comfortable, though. When I woke up with an aching back I was still disappointed in the product itself.
+Q5 Interviewer: Taking the whole experience into account, how satisfied were you, would you choose AeroNova again, and what would you change? Was there any further experience worth mentioning?
+A5 Passenger: Afterwards I contacted the service team and they offered a partial refund of the upgrade within a week. That seemed fair. Overall I feel mixed and would consider AeroNova again if I could be confident in the seat condition. I appreciate the response but would prefer not to need it in the first place.
+
+=== AN-013 ===
+Synthetic passenger interview | English | Target duration: approximately 3 minutes
+Q1 Interviewer: Could you tell me what brought you on this trip, how often you fly, and what matters most to you when choosing an airline?
+A1 Passenger: We travelled as a family with two children. Planning everything took longer than the flight itself because we had equipment to bring and needed seats together. We were paying for four tickets and had already budgeted for the holiday, so the full cost was the biggest consideration for us.
+Q2 Interviewer: How did you find the price, the booking process and the information about what was included?
+A2 Passenger: We thought the price we saw included the practical things a family needs. When we selected adjacent seats there was a separate charge for each one. Being split up would have made the flight difficult. I felt the original price was misleading and lost confidence in it. At boarding there was no clear family queue.
+Q3 Interviewer: How did the baggage arrangements work for you?
+A3 Passenger: At the gate we were told one of our bags was too large, even though we had measured it before leaving home. I found the size information confusing and we had to move belongings around with the children standing beside us. It would help to have an illustrated guide showing exactly what counts.
+Q4 Interviewer: What was your experience with the cabin staff? Did their actions affect how you felt?
+A4 Passenger: The cabin crew helped us get settled and one of them brought a spare cup when a drink spilled. They were kind and patient. I was grateful because we were already stressed. But their kindness did not undo the extra money, and I was still upset about how awkward the boarding process had been.
+Q5 Interviewer: Taking the whole experience into account, how satisfied were you, would you choose AeroNova again, and what would you change?
+A5 Passenger: Overall I was dissatisfied and would not book them for the next family holiday. We need to know we can sit together and what our bags will cost before paying. If AeroNova made a straightforward family bundle without unexpected charges, I might reconsider in the future.
+
+=== AN-014 ===
+Synthetic passenger interview | English | Target duration: approximately 3 minutes
+Q1 Interviewer: Could you tell me what brought you on this trip, how often you fly, and what matters most to you when choosing an airline?
+A1 Passenger: We went to visit a theme park for a school break. I was travelling with a young child and my partner. I have done this kind of trip a few times, and the most important thing is reducing the number of complicated decisions we have to make at the airport.
+Q2 Interviewer: How did the digital tools work as you prepared for the flight?
+A2 Passenger: Check-in was good. The app kept our boarding passes together, and I could show all three of them from one phone. There was an announcement inviting families with younger children to board first. Having a little extra time to find the seats made the start much calmer than our previous holiday.
+Q3 Interviewer: How did the actual timing of the journey compare with what you had expected?
+A3 Passenger: We sat on the aircraft for about an hour without leaving. There were a few announcements, but none gave us a realistic idea of how long we would be there. My child was getting restless and wanted to know when we could go. I found the lack of information more stressful than the waiting.
+Q4 Interviewer: What was your experience with the cabin staff? Did their actions affect how you felt?
+A4 Passenger: A member of the cabin team spoke to my child and brought a cup of water. I hadn't asked for special treatment, but the gesture meant a lot. That genuinely made me feel better about the delay. I know they cannot control when air traffic control gives the plane permission to leave.
+Q5 Interviewer: Taking the whole experience into account, how satisfied were you, would you choose AeroNova again, and what would you change?
+A5 Passenger: I would describe the trip as mixed and I would book them again. The good boarding experience counts for a lot when travelling with children. If they gave more practical updates during a wait, including whether passengers could get refreshments, I would feel more comfortable recommending them to other families.
+
+=== AN-015 ===
+Synthetic passenger interview | English | Target duration: approximately 3 minutes
+Q1 Interviewer: Could you tell me what brought you on this trip, how often you fly, and what matters most to you when choosing an airline?
+A1 Passenger: We were taking the children to see relatives abroad, but the trip was primarily our family holiday. We chose a connecting route because it fitted the dates. I wanted enough time between flights to keep everyone together and find somewhere to eat. A complicated airport transfer with children is never much fun.
+Q2 Interviewer: How did the actual timing of the journey compare with what you had expected?
+A2 Passenger: The first flight landed late and we had to hurry through the terminal for the connection. The information on the mobile pass still showed the old gate, which had changed. We nearly missed the second flight. It was upsetting because we didn't know whether anyone was expecting us or how to ask for help.
+Q3 Interviewer: How did the baggage arrangements work for you?
+A3 Passenger: When we arrived, the children's suitcase was missing. It took two days for it to be delivered. The tracking page showed the same status the entire time, and I couldn't work out whether it was still at the hub. We had brought spare clothing but not enough for two full days.
+Q4 Interviewer: Did you need any help after the journey? How was your request handled?
+A4 Passenger: I contacted the baggage service about essential purchases. After two emails and a call I still could not get a decision on the expenses. Different people asked me for the same information. I would like one case owner and a clear date by which I can expect a proper answer.
+Q5 Interviewer: Taking the whole experience into account, how satisfied were you, would you choose AeroNova again, and what would you change?
+A5 Passenger: I was dissatisfied. The children were tired and I was tired of chasing things when we should have been enjoying the holiday. I might consider AeroNova only for a direct flight next time. I wouldn't immediately rule out the airline completely, but I don't want to repeat a connecting journey like that.
+
+=== AN-016 ===
+Synthetic passenger interview | English | Target duration: approximately 3 minutes
+Q1 Interviewer: Could you tell me what brought you on this trip, how often you fly, and what matters most to you when choosing an airline?
+A1 Passenger: Our family takes a couple of trips together and sometimes an extra weekend. This time there were three of us, with a stroller. What matters to me is knowing where the equipment goes, when we should arrive, and how to get everyone through the airport without having to negotiate at every step.
+Q2 Interviewer: How did you find the price, the booking process and the information about what was included?
+A2 Passenger: The booking page showed the allowance for children's equipment separately from paid luggage. We knew what was included and I trusted the total. The stroller was tagged at the gate and returned just outside the aircraft at our destination. It was much easier than carrying a tired child through a terminal.
+Q3 Interviewer: How did the airport and boarding experience go?
+A3 Passenger: We checked in at home and the three seats were together. Families were invited to board early, and there was no pressure from the queue behind us. It was a surprisingly calm start. In the past, on a different carrier, we had been rushed, so this was a noticeable improvement.
+Q4 Interviewer: What was your experience with the cabin staff? Did their actions affect how you felt?
+A4 Passenger: The cabin team were attentive and made sure we had a little time to get organised. I found the seat and the cabin generally clean. It was not a premium product and I did not pay for one. The service was appropriate for the kind of journey we were making.
+Q5 Interviewer: Taking the whole experience into account, how satisfied were you, would you choose AeroNova again, and what would you change?
+A5 Passenger: I was very satisfied and would use AeroNova for a family holiday again. I wouldn't need them to introduce a dedicated children's entertainment programme for a short flight. I'd rather have them keep the stroller arrangements and boarding process dependable across all airports, particularly when the terminal is busy.
+
+=== AN-017 ===
+Synthetic passenger interview | English | Target duration: approximately 3 minutes
+Q1 Interviewer: Could you tell me what brought you on this trip, how often you fly, and what matters most to you when choosing an airline?
+A1 Passenger: I fly to see relatives several times a year and usually need a connection. There aren't many direct options from where I live. I tend to choose the airline that has a sensible combination of routes. I'm often carrying gifts and things for the family, so I need a checked suitcase.
+Q2 Interviewer: How did the actual timing of the journey compare with what you had expected?
+A2 Passenger: On the first leg we left nearly an hour late. Nobody at the gate told us whether our connections were still realistic. I kept looking at the clock, because I knew the onward flight was the last one that evening. We did make it, but only after walking very quickly through the airport.
+Q3 Interviewer: How did the baggage arrangements work for you?
+A3 Passenger: I was surprised to see my suitcase arriving at the final destination on the same flight. I had expected it to miss the connection. The bag looked fine and it was easy to collect. That was a positive part of the trip because it meant I didn't have to spend the next morning waiting for a delivery.
+Q4 Interviewer: What was your experience with the cabin staff? Did their actions affect how you felt?
+A4 Passenger: The crew on the first aircraft were friendly when I asked about getting to the connection. They could not promise anything, but explained where the transfer signs would be. That small bit of reassurance calmed me down. It did not make up all the lost time, yet I felt someone had listened.
+Q5 Interviewer: Taking the whole experience into account, how satisfied were you, would you choose AeroNova again, and what would you change?
+A5 Passenger: I feel mixed, but would still use AeroNova because of the route. If a competitor offered a similar schedule I would compare them. It would be useful to receive connection-specific guidance on the phone during a disruption so that I know which direction to go before getting off the first aircraft.
+
+=== AN-018 ===
+Synthetic passenger interview | English | Target duration: approximately 3 minutes
+Q1 Interviewer: Could you tell me what brought you on this trip, how often you fly, and what matters most to you when choosing an airline?
+A1 Passenger: I was going to spend a week with an old friend. Because I can stay with friends, the flight is one of the larger travel costs. I usually choose the option with the best complete price, and I can move my trip by a few days. I don't need a particular airline.
+Q2 Interviewer: How did you find the price, the booking process and the information about what was included?
+A2 Passenger: The fare and the bag allowance were clearly displayed before I booked. I chose the ticket including a suitcase and everything matched what I read. That made me trust their pricing. The suitcase was delivered in good condition, which I appreciated because I had packed a few fragile souvenirs from home.
+Q3 Interviewer: How did the actual timing of the journey compare with what you had expected?
+A3 Passenger: There was no meaningful delay. We arrived a little ahead of schedule, and the self-service check-in kiosk was easy to use. I prefer a printed pass because my phone battery doesn't last very long. It was nice to be able to choose that without a complicated trip to a staffed counter.
+Q4 Interviewer: What was your experience with the cabin staff? Did their actions affect how you felt?
+A4 Passenger: I asked an attendant if they could help me find a free space for my jacket, and they did. They seemed patient with people asking questions about the route. I liked that the announcements were easy to understand. It was a small thing, but I felt more at ease than I had expected.
+Q5 Interviewer: Taking the whole experience into account, how satisfied were you, would you choose AeroNova again, and what would you change?
+A5 Passenger: I was satisfied and would book them again if the total price remains fair. I don't know how they handle a cancellation since mine went well. I wouldn't claim their service is always excellent based on just this flight, but personally I have no reason to avoid them after this experience.
+
+=== AN-019 ===
+Synthetic passenger interview | English | Target duration: approximately 3 minutes
+Q1 Interviewer: Could you tell me what brought you on this trip, how often you fly, and what matters most to you when choosing an airline?
+A1 Passenger: I was travelling to visit relatives and return home after ten days. The total price matters because I make the journey several times and pay for it myself. There are a few possible connections, so I normally compare them. I keep an eye on how much the whole trip will cost with a suitcase.
+Q2 Interviewer: How did you find the price, the booking process and the information about what was included?
+A2 Passenger: I selected a fare that showed a suitcase for the outbound leg. Only at the last stage did I realise the return had a different allowance and I needed to add it separately. The overall fare was not what I thought I was comparing. I found it misleading and no longer trust the price shown at first.
+Q3 Interviewer: How did the actual timing of the journey compare with what you had expected?
+A3 Passenger: The connection home was cancelled. To be fair, the notification arrived before I left the first airport and gave a reason. I appreciated that part, even though the next connection was the following morning. I lost a day of work. What I needed next was quick help arranging an alternative journey.
+Q4 Interviewer: Did you need any help after the journey? How was your request handled?
+A4 Passenger: The hotel expense claim was still not resolved a month after I sent in the receipts. I tried the chat and then a phone call, and neither could tell me when someone would look at it. I received two generic messages. I want a traceable decision rather than having to start again with every contact.
+Q5 Interviewer: Taking the whole experience into account, how satisfied were you, would you choose AeroNova again, and what would you change? Was there any further experience worth mentioning?
+A5 Passenger: The cabin team were courteous and I cannot fault them. That isn't enough to win me back. I am unhappy with the experience overall and will book a different airline for the next visit. Until I see a clear expense resolution process, I don't want to risk paying for another disrupted trip.
+
+=== AN-020 ===
+Synthetic passenger interview | English | Target duration: approximately 3 minutes
+Q1 Interviewer: Could you tell me what brought you on this trip, how often you fly, and what matters most to you when choosing an airline?
+A1 Passenger: I was visiting a friend and travelling with a companion who needs step-free assistance. I don't fly often, and I had arranged the assistance ahead of the trip. The most important thing for us was a reliable handover between the ground staff at departure and the team at arrival.
+Q2 Interviewer: Can you describe what happened with the assistance you had arranged?
+A2 Passenger: At the destination we remained in the aircraft after the other passengers had left. We had to wait nearly forty minutes for the assistance team. Nobody had confirmed when they were coming. My companion felt forgotten. I would like a named point of contact for the service rather than having to ask several different people.
+Q3 Interviewer: How did the actual timing of the journey compare with what you had expected?
+A3 Passenger: The actual flight arrived on time. I want to be clear that I am not complaining about the aircraft's punctuality. The wait happened after arrival because the assistance arrangement was not ready. An arrival time on a screen doesn't capture the time it takes for someone to leave the aircraft.
+Q4 Interviewer: What was your experience with the cabin staff? Did their actions affect how you felt?
+A4 Passenger: The cabin staff stayed with us and offered water until the ground team finally came. They did everything they could within their responsibility, and I appreciated that. I still feel the arrangement itself was unreliable. Their friendliness is worth recognising separately from the service that failed.
+Q5 Interviewer: Taking the whole experience into account, how satisfied were you, would you choose AeroNova again, and what would you change?
+A5 Passenger: Overall I have mixed feelings. We would consider AeroNova if the airline confirmed the assistance arrangements at both airports beforehand. I don't think everyone travelling has the same needs, and I know this is one particular experience. But for us, whether the promised help arrives is more important than a cheaper fare.

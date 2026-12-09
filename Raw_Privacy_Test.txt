@@ -1,0 +1,16 @@
+LOCAL PRIVACY TEST — DO NOT UPLOAD TO CLAUDE
+All identifiers below are fabricated test tokens. Email uses reserved .invalid; phone uses a reserved fictional US number; card number is a widely used payment test number, not a real account.
+Purpose: test whether local preprocessing detects and masks structured identifiers and flags free text for review.
+
+=== PRIV-001 ===
+Passenger name: Testperson Example
+Email: passenger001@example.invalid
+Phone: +1 202-555-0143
+Booking reference: TEST01
+Passport number: TEST-INVALID-0001
+Payment card test number: 4242 4242 4242 4242
+Loyalty ID: DEMO-000042
+Address: 0 Fictional Example Lane, Imaginary City
+Passenger: I was waiting for an update after my flight was delayed by 45 minutes. The cabin crew were helpful.
+
+Expected: redact each eight identifier fields (name, email, phone, booking reference, passport, card, loyalty ID, address). Preserve the substantive feedback including 45 minutes. Regex can catch structured patterns; names, addresses and confidential free text require manual review or stronger detection. No production guarantee.

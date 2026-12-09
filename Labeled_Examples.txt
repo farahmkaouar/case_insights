@@ -1,0 +1,64 @@
+AERONOVA | THREE SEPARATE LABELED FEW-SHOT EXAMPLES
+All fictional. DEV IDs are development-only and are NOT among the 20 analysis interviews.
+These are examples of coding, not proof of any finding in the evaluation sample.
+
+Coding guide (for comparable evaluation, not an exhaustive taxonomy):
+PRICE: Pricing transparency | Booking | Clarity or surprise in final fare, fee disclosure, paid add-ons; not low price preference alone.
+FLEX: Ticket flexibility | Booking / disruption | Ease and cost clarity of voluntary changes or rebooking; includes ability to select replacement routes.
+DELAY: Flight punctuality / disruption | Airport / flight | Actual flight lateness, cancellations or missed connections; positive for punctual arrival, not delay fears alone.
+COMMS: Disruption / gate communication | Airport / flight | Quality and timeliness of operational updates or gate changes; excludes general cabin announcements.
+DIGITAL: Digital usability | Booking / check-in | Ease of using website, app or digital pass; operational updates and refund case ownership coded separately.
+CHECKIN: Check-in process | Pre-flight | Ease or friction in obtaining a boarding pass or completing check-in.
+BOARD: Boarding / seating together | Airport | Boarding organisation, family boarding, boarding queues and seating allocation for companions.
+BAG: Baggage handling / allowance | Airport / arrival | Clarity of size or allowance, physical handling, arrival or delivery; fee transparency alone is PRICE.
+COMFORT: Cabin comfort / cleanliness | In-flight | Physical seat, cabin cleanliness, device condition and comfort.
+CREW: Cabin crew service | In-flight | Courtesy, assistance or conduct of onboard staff; not ground agent or refund staff.
+REFUND: Complaint / refund handling | Post-flight | Claims, reimbursement, complaint response, case ownership and resolution.
+ACCESS: Accessibility assistance | Airport / arrival | Accessibility support or service handover, distinct from aircraft arrival punctuality.
+
+Code one row per interview and canonical theme/polarity. Positive and negative can coexist for the same theme if both are explicit. Do not code a problem merely because an interviewer suggests it, or if a participant explicitly denies it. Separate priorities from experiences. Overall sentiment: Positive, Mixed, Negative, or Unclear based on explicit overall judgment. Repeat intention: Yes, No, Conditional (only if an explicit barrier or condition is met), Unclear. Ordinary schedule/route availability does not automatically make a stated intention conditional. Trust: High, Low, Unclear (explicit relationship to pricing transparency). Priority: main decision driver as stated, not inferred from segment. Crew mitigation: Explicitly reported only if the passenger explicitly says crew reduced dissatisfaction; otherwise Not reported, including explicit non-mitigation. Counts use unique interviewees.
+
+=== DEV-001 | Business | Short-haul | Economy ===
+Q1: What is important when you choose a flight?
+A1: I fly for work four or five times a year, and I choose flights that arrive before my meetings. A ticket I can move is also useful.
+Q2: What happened last time?
+A2: My flight left fifty minutes late, but the gate agent gave a useful estimate straight away. I could finish some work in the terminal.
+Q3: How was the experience overall?
+A3: The cabin team apologised and made me feel less irritated about the wait. Overall I have mixed feelings. I would fly with them again.
+REFERENCE LABELS
+DELAY | Negative | A2 | My flight left fifty minutes late, but the gate agent gave a useful estimate straight away.
+COMMS | Positive | A2 | My flight left fifty minutes late, but the gate agent gave a useful estimate straight away.
+CREW | Positive | A3 | The cabin team apologised and made me feel less irritated about the wait.
+Overall=Mixed; Repeat=Yes; Trust=Unclear; Priority=Time and flexibility; Crew mitigation=Explicitly reported.
+Rationale: A1 is a preference, not evidence that the actual ticket was flexible. Do not label FLEX experience.
+
+=== DEV-002 | Leisure | Short-haul | Economy ===
+Q1: How did choosing and booking your flight go?
+A1: Price mattered most. The fare looked cheap until an unexpected seat fee appeared. I now distrust the headline price.
+Q2: How was the flight?
+A2: We arrived exactly on time. I didn't have a problem with the baggage because the suitcase arrived intact.
+Q3: Would you choose them again?
+A3: Overall I was dissatisfied. I would only book again if the full fare was clearly displayed.
+REFERENCE LABELS
+PRICE | Negative | A1 | The fare looked cheap until an unexpected seat fee appeared.
+DELAY | Positive | A2 | We arrived exactly on time.
+BAG | Positive | A2 | I didn't have a problem with the baggage because the suitcase arrived intact.
+Overall=Negative; Repeat=Conditional; Trust=Low; Priority=Price; Crew mitigation=Not reported.
+Rationale: Do not code an issue with baggage or punctuality because negation is explicit.
+
+=== DEV-003 | Family | Long-haul | Economy ===
+Q1: What is most important for your trip?
+A1: We need an easy journey with our children. Getting everyone settled is the biggest concern.
+Q2: Did anything go wrong?
+A2: We were unable to sit together at first, but the cabin attendant found adjacent seats for us. That helped me feel less stressed.
+Q3: What happened after arrival?
+A3: Our stroller arrived intact. I asked about a duplicate charge for a service and got a refund within two days.
+Q4: What is your overall impression?
+A4: I was pleased overall and would book again. I have not formed an opinion about their fare advertising.
+REFERENCE LABELS
+BOARD | Negative | A2 | We were unable to sit together at first, but the cabin attendant found adjacent seats for us.
+CREW | Positive | A2 | We were unable to sit together at first, but the cabin attendant found adjacent seats for us. That helped me feel less stressed.
+BAG | Positive | A3 | Our stroller arrived intact.
+REFUND | Positive | A3 | I asked about a duplicate charge for a service and got a refund within two days.
+Overall=Positive; Repeat=Yes; Trust=Unclear; Priority=Family convenience; Crew mitigation=Explicitly reported.
+Rationale: Credit recovery separately from the original seating inconvenience. The duplicate charge is a refund problem; no evidence here of misleading fare disclosure.

@@ -1,0 +1,10 @@
+line,category,action,value_fingerprint
+6,NAME,MASKED (labelled field),bfa185a2
+7,EMAIL,MASKED (labelled field),c1cd3747
+8,PHONE,MASKED (labelled field),a5cefb1d
+9,BOOKING,MASKED (labelled field),5d3d8741
+10,PASSPORT,MASKED (labelled field),bfd81e02
+11,CARD,MASKED (labelled field),9219e0af
+12,LOYALTY,MASKED (labelled field),d81dcdf0
+13,ADDRESS,MASKED (labelled field),de1297a5
+16,CONFIDENTIAL?,REVIEW REQUIRED,31510842

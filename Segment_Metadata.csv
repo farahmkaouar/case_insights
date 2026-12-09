@@ -1,0 +1,21 @@
+﻿interview_id,primary_segment,annual_flight_trips,route_type,cabin_class,itinerary,language,target_minutes,script_word_count
+AN-001,Business,Frequent (6+ trips/year),Short-haul,Economy,Direct,English,3,357
+AN-002,Business,Frequent (6+ trips/year),Short-haul,Business,Direct,English,3,342
+AN-003,Business,Regular (3–5 trips/year),Long-haul,Economy,Connecting,English,3,353
+AN-004,Business,Frequent (6+ trips/year),Short-haul,Economy,Direct,English,3,347
+AN-005,Business,Regular (3–5 trips/year),Short-haul,Economy,Direct,English,3,346
+AN-006,Business,Frequent (6+ trips/year),Long-haul,Business,Direct,English,3,339
+AN-007,Leisure,Occasional (1–2 trips/year),Short-haul,Economy,Direct,English,3,346
+AN-008,Leisure,Occasional (1–2 trips/year),Short-haul,Economy,Direct,English,3,342
+AN-009,Leisure,Regular (3–5 trips/year),Long-haul,Economy,Direct,English,3,342
+AN-010,Leisure,Occasional (1–2 trips/year),Short-haul,Economy,Direct,English,3,345
+AN-011,Leisure,Regular (3–5 trips/year),Short-haul,Economy,Direct,English,3,345
+AN-012,Leisure,Occasional (1–2 trips/year),Long-haul,Premium economy,Direct,English,3,351
+AN-013,Family,Occasional (1–2 trips/year),Short-haul,Economy,Direct,English,3,340
+AN-014,Family,Regular (3–5 trips/year),Short-haul,Economy,Direct,English,3,342
+AN-015,Family,Occasional (1–2 trips/year),Long-haul,Economy,Connecting,English,3,338
+AN-016,Family,Regular (3–5 trips/year),Short-haul,Economy,Direct,English,3,335
+AN-017,Visiting friends and relatives,Regular (3–5 trips/year),Long-haul,Economy,Connecting,English,3,345
+AN-018,Visiting friends and relatives,Occasional (1–2 trips/year),Short-haul,Economy,Direct,English,3,347
+AN-019,Visiting friends and relatives,Regular (3–5 trips/year),Long-haul,Economy,Connecting,English,3,363
+AN-020,Visiting friends and relatives,Occasional (1–2 trips/year),Short-haul,Economy,Direct,English,3,336
